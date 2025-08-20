@@ -13,8 +13,8 @@ html,body{
 }
 
 .container{
-    height: 65vh;
-    width: 50vh;
+    height: 500px;
+    width: 380px;
     background-color: rgb(163, 255, 255);
    box-shadow: 2px 6px 25px rgb(4, 4, 110);
    border-radius: 25px;
@@ -29,7 +29,7 @@ html,body{
     color: white;
     margin-top: 10px;
     margin-bottom: 50px;
-    margin-left: 65px;
+    margin-left: 90px;
     border-radius: 25px;
     background-color: rgb(53, 48, 184);
 }
@@ -83,4 +83,5 @@ html,body{
     align-items: center;
     margin-top: 20px;
     color: blue;
+
 }
